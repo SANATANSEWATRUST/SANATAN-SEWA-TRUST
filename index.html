@@ -1,108 +1,1326 @@
+<!DOCTYPE html>
 
-<!doctype html>
-<!--[if lte IE 9]>
-<html lang="en" class="oldie">
-<![endif]-->
-<!--[if gt IE 9]><!-->
 <html lang="en">
-<!--<![endif]-->
 
 <head>
 
-  <meta charset="utf-8">
-  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <meta charset="utf-8" />
 
-  <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="ynKVqnG1tB5nxLA-Dj-FKOB-BwozPMKLd0dSmuHJq5fsOlzcJCD7tlshxLv0Wo1E9UKEM03TTREcdexBURK75Q" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  
+  <title>Sanatan Seva Trust — सेवा, सद्भावना, संस्कार</title>
 
-    <!--
-Copyright (c) 2025 by Ashok Adhikari (https://codepen.io/Ashok-Adhikari/pen/qEOYrPL)
+  <meta name="description" content="Sanatan Seva Trust — A dharmic initiative protecting cows, feeding street dogs, supporting temples and spreading the values of Sanatan Dharma." />
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+  <meta property="og:title" content="Sanatan Seva Trust — सेवा, सद्भावना, संस्कार" />
 
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+  <meta property="og:description" content="Join our seva: Gau Seva • Temple Support • Street Dog Care • Annadanam" />
 
-THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+  <meta property="og:type" content="website" />
 
+  <meta property="og:url" content="https://YOUR-GITHUB-PAGES-URL" />
 
--->
+  <meta property="og:image" content="REPLACE_OG_IMAGE_URL" />
 
-
-  <title>Sanatan</title>
-
-  <link rel="stylesheet" href="https://cpwebassets.codepen.io/assets/fullpage/fullpage-3f5d2eba435c38fad3be0c972eb70c6c30f714f251dc2d2c8e6968c30ce359f4.css" />
-  <link rel="stylesheet" href="https://cpwebassets.codepen.io/assets/global/global-78ea36b1bd65a66c0ce07010e228f3e8d072d10b89848d1dd9d012b3c9f42629.css" media="all" />
-  <link rel="stylesheet" href="https://cpwebassets.codepen.io/assets/packs/css/everypage-40a47bda.css" />
-  <link rel="stylesheet" href="https://cpwebassets.codepen.io/assets/page/page-f0d7b495e63e1bc150e9d461c0ba20300ce8893aeb3cbf80995b95271e4720ae.css" media="all" />
-  <link rel="stylesheet" href="https://cpwebassets.codepen.io/assets/editor/editor-74e9b05132d1286c2791b1bfde8ed3c2f6517e22230829453b1c02fc6fe88b04.css" media="all" />
-
-  
-
-<style type="text/css">@font-face {font-family:Lato;font-style:normal;font-weight:400;src:url(/cf-fonts/s/lato/5.0.18/latin-ext/400/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Lato;font-style:normal;font-weight:400;src:url(/cf-fonts/s/lato/5.0.18/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Lato;font-style:normal;font-weight:700;src:url(/cf-fonts/s/lato/5.0.18/latin/700/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Lato;font-style:normal;font-weight:700;src:url(/cf-fonts/s/lato/5.0.18/latin-ext/700/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Lato;font-style:normal;font-weight:900;src:url(/cf-fonts/s/lato/5.0.18/latin/900/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Lato;font-style:normal;font-weight:900;src:url(/cf-fonts/s/lato/5.0.18/latin-ext/900/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Lato;font-style:italic;font-weight:400;src:url(/cf-fonts/s/lato/5.0.18/latin-ext/400/italic.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Lato;font-style:italic;font-weight:400;src:url(/cf-fonts/s/lato/5.0.18/latin/400/italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Lato;font-style:italic;font-weight:700;src:url(/cf-fonts/s/lato/5.0.18/latin/700/italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Lato;font-style:italic;font-weight:700;src:url(/cf-fonts/s/lato/5.0.18/latin-ext/700/italic.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Lato;font-style:italic;font-weight:900;src:url(/cf-fonts/s/lato/5.0.18/latin/900/italic.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Lato;font-style:italic;font-weight:900;src:url(/cf-fonts/s/lato/5.0.18/latin-ext/900/italic.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}</style>
-      <meta name="twitter:title" content="Sanatan">
-    <meta name="twitter:description" content="...">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://shots.codepen.io/username/pen/qEOYrPL-800.jpg?version=1755801982">
+  <link rel="icon" href="REPLACE_FAVICON_URL" />
 
 
-    <meta property="og:image" content="https://shots.codepen.io/username/pen/qEOYrPL-800.jpg?version=1755801982" itemprop="thumbnailUrl">
-    <meta property="og:title" content="Sanatan">
-    <meta property="og:url" content="https://codepen.io/Ashok-Adhikari/details/qEOYrPL">
-    <meta property="og:description" content="...">
+
+  <!-- Fonts (safe, fast) -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@500;700&display=swap" rel="stylesheet" />
 
 
-  <link rel="alternate" type="application/json+oembed"
-  href="https://codepen.io/api/oembed?url=https%3A%2F%2Fcodepen.io%2FAshok-Adhikari%2Fpen%2FqEOYrPL&format=json"
-  title="Sanatan" />
 
-  
+  <style>
 
-    <link rel="apple-touch-icon" type="image/png" href="https://cpwebassets.codepen.io/assets/favicon/apple-touch-icon-5ae1a0698dcc2402e9712f7d01ed509a57814f994c660df9f7a952f3060705ee.png" />
+    :root{
 
-    <meta name="apple-mobile-web-app-title" content="CodePen">
+      --saffron:#ff6a00; /* primary */
 
-    <link rel="icon" type="image/x-icon" href="https://cpwebassets.codepen.io/assets/favicon/favicon-aec34940fbc1a6e787974dcd360f2c6b63348d4b1f4e06c77743096d55480f33.ico" />
+      --saffron-deep:#e25c00;
 
-    <link rel="mask-icon" type="image/x-icon" href="https://cpwebassets.codepen.io/assets/favicon/logo-pin-b4b4269c16397ad2f0f7a01bcdf513a1994f4c94b8af2f191c09eb0d601762b1.svg" color="#111" />
+      --saffron-soft:#fff0e5;
+
+      --leaf:#0b6b3a;   /* accent */
+
+      --cream:#fffaf2;  /* bg */
+
+      --ink:#2d2a26;    /* text */
+
+      --gold:#c9a15b;
+
+      --maroon:#7a2f2f;
+
+      --shadow:0 12px 30px rgba(0,0,0,.12);
+
+      --radius:22px;
+
+    }
+
+    *{box-sizing:border-box}
+
+    html,body{margin:0;padding:0;background:var(--cream);color:var(--ink);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;line-height:1.65;scroll-behavior:smooth}
+
+    a{color:inherit;text-decoration:none}
+
+    img{max-width:100%;display:block}
 
 
+
+    /* Header */
+
+    header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.86);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid #f0e4da}
+
+    .wrap{max-width:1200px;margin:auto;padding:0 18px}
+
+    .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800}
+
+    .brand img{height:36px;width:auto;border-radius:10px}
+
+    .navlinks{display:flex;gap:20px;font-weight:600}
+
+    .navlinks a{padding:8px 10px;border-radius:12px}
+
+    .navlinks a:hover{background:#fff6ef;color:var(--saffron)}
+
+    .cta{display:flex;gap:10px}
+
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 16px;border-radius:14px;border:0;font-weight:700;cursor:pointer}
+
+    .btn.primary{background:var(--saffron);color:#fff;box-shadow:0 8px 20px rgba(226,92,0,.25)}
+
+    .btn.primary:hover{background:var(--saffron-deep)}
+
+    .btn.ghost{background:#fff;border:1px solid #f2e6d9}
+
+
+
+    /* Hero with waving dharmic flag */
+
+    .hero{position:relative;overflow:hidden;background:linear-gradient(140deg,#fff,#fff7ee 60%,#ffe8ca)}
+
+    .hero .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;padding:60px 0}
+
+    .kicker{letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:700}
+
+    h1{font-family:Poppins,Inter,sans-serif;font-size:48px;line-height:1.1;margin:10px 0}
+
+    .lead{font-size:18px;color:#594d43;max-width:680px}
+
+    .badges{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+
+    .tag{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:#fff;border:1px solid #f2e6d9;font-weight:600;font-size:13px}
+
+
+
+    /* Waving saffron flag */
+
+    .flag-wrap{position:absolute;inset:auto 0 0 auto;right:-120px;bottom:-40px;pointer-events:none;opacity:.25}
+
+    .flag{width:520px;height:300px;background:url('REPLACE_FLAG_URL') center/cover no-repeat;border-radius:14px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.18));transform-origin:left center;animation:wave 4.5s ease-in-out infinite}
+
+    @keyframes wave{0%,100%{transform:perspective(800px) rotateY(-14deg) skewY(0)}50%{transform:perspective(800px) rotateY(-6deg) skewY(-1.5deg)}}
+
+
+
+    /* Devotional ticker */
+
+    .ticker{background:var(--saffron);color:#fff;font-weight:800}
+
+    .ticker-rail{white-space:nowrap;overflow:hidden}
+
+    .ticker-rail span{display:inline-block;padding:10px 28px}
+
+    .ticker-rail .inner{display:inline-block;padding-left:100%;animation:ticker 28s linear infinite}
+
+    @keyframes ticker{0%{transform:translate3d(0,0,0)}100%{transform:translate3d(-100%,0,0)}}
+
+
+
+    /* Sections */
+
+    section{padding:70px 0}
+
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}
+
+    .section-head h2{font-family:Poppins,Inter,sans-serif;font-size:30px;margin:0;color:var(--saffron)}
+
+    .card{background:#fff;border:1px solid #f1e4d8;border-radius:var(--radius);box-shadow:var(--shadow)}
+
+    .pad{padding:22px}
+
+
+
+    /* About + Values */
+
+    .features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+
+    .feature{padding:18px;border-radius:18px;background:#fff;border:1px dashed #f0dfcc}
+
+    .feature b{color:var(--leaf)}
+
+
+
+    /* Causes grid */
+
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+
+
+
+    /* Gallery with lightbox */
+
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+
+    .gallery img{border-radius:16px;cursor:pointer;border:2px solid #f3e7db}
+
+    #lightbox{position:fixed;inset:0;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;z-index:1200}
+
+    #lightbox .box{max-width:min(92vw,1100px);max-height:90vh}
+
+
+
+    /* Donate block */
+
+    .donate-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+
+    .bank{background:#fff;border-radius:18px;padding:18px;border:1px solid #f2e6d9}
+
+    .bank code{background:#fff7ee;padding:3px 6px;border-radius:6px}
+
+    .qr-wall{display:flex;flex-wrap:wrap;gap:12px}
+
+    .qr{border:2px solid #f0dfcc;border-radius:18px;padding:10px;width:180px;background:#fff}
+
+
+
+    /* Accordion (FAQ) */
+
+    details{background:#fff;border-radius:16px;border:1px solid #f0dfcc;padding:14px}
+
+    details+details{margin-top:10px}
+
+    summary{cursor:pointer;font-weight:800;color:var(--maroon)}
+
+
+
+    /* Timeline */
+
+    .timeline{position:relative;padding-left:26px}
+
+    .timeline::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:#f0dfcc}
+
+    .tick{position:relative;padding:12px 12px 12px 22px}
+
+    .tick::before{content:"";position:absolute;left:-3px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--saffron)}
+
+
+
+    /* Floating petals */
+
+    .petal{position:fixed;top:-40px;width:16px;height:16px;background:radial-gradient(ellipse at center,#ffd3a1,#ffb276);border-radius:60% 40% 60% 40%;opacity:.7;animation:fall linear forwards;z-index:0}
+
+    @keyframes fall{to{transform:translateY(110vh) rotate(320deg)}}
+
+
+
+    /* Counters */
+
+    .meters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+
+    .meter{background:#fff;border:1px solid #f0dfcc;border-radius:18px;padding:18px;text-align:center}
+
+    .meter b{font-size:34px;color:var(--saffron)}
+
+
+
+    /* Newsletter + Forms */
+
+    input,textarea{width:100%;padding:12px 14px;border:1px solid #e7d8c8;border-radius:12px;background:#fff}
+
+    label{font-weight:700;font-size:14px}
+
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+
+
+    /* Footer */
+
+    footer{background:#1d1208;color:#f9efe4}
+
+    .fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:20px}
+
+    .fine{border-top:1px solid rgba(255,255,255,.12);margin-top:20px;padding-top:16px;font-size:13px;color:#d9c9b9}
+
+
+
+    /* Utilities */
+
+    .mt-1{margin-top:6px}.mt-2{margin-top:10px}.mt-3{margin-top:16px}.mt-4{margin-top:22px}.mt-5{margin-top:28px}
+
+    .grid{display:grid}.center{text-align:center}.hide{display:none}
+
+
+
+    /* Back to top */
+
+    #toTop{position:fixed;right:16px;bottom:16px;background:var(--saffron);color:#fff;border:0;border-radius:999px;padding:12px 14px;font-weight:900;box-shadow:var(--shadow);display:none;z-index:1300}
+
+
+
+    /* Small screens */
+
+    @media(max-width:960px){
+
+      .hero .grid{grid-template-columns:1fr}
+
+      .flag-wrap{opacity:.18;right:-60px}
+
+      .features{grid-template-columns:repeat(2,1fr)}
+
+      .grid-3{grid-template-columns:1fr 1fr}
+
+      .gallery{grid-template-columns:repeat(2,1fr)}
+
+      .donate-grid{grid-template-columns:1fr}
+
+      .meters{grid-template-columns:repeat(2,1fr)}
+
+      .fcols{grid-template-columns:1fr 1fr}
+
+      .row{grid-template-columns:1fr}
+
+    }
+
+    @media(max-width:560px){.features{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.meters{grid-template-columns:1fr}.fcols{grid-template-columns:1fr}}
+
+  </style>
 
 </head>
 
-<body class="fullpage logged-in">
+<body>
 
-  <header id="main-header" class="main-header"></header>
+  <!-- Ticker -->
 
-  <div class="oldie-header">
-    <a href="https://codepen.io/Ashok-Adhikari/pen/qEOYrPL?nocache=true&amp;view=pen">Edit Pen</a>
+  <div class="ticker">
+
+    <div class="wrap">
+
+      <div class="ticker-rail">
+
+        <div class="inner">
+
+          <span>🙏 जय श्री राम</span>
+
+          <span>🕉️ धर्मो रक्षति रक्षितः</span>
+
+          <span>🚩 वसुधैव कुटुम्बकम्</span>
+
+          <span>🔱 हर हर महादेव</span>
+
+          <span>🪔 सर्वे भवन्तु सुखिनः</span>
+
+          <span>🧡 गौ माता की जय</span>
+
+          <span>🕊️ लोकाः समस्ताः सुखिनो भवन्तु</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
   </div>
 
-  <div id="result-iframe-wrap" role="main">
 
-    <iframe
-      id="result"
-      src="https://codepen.io/Ashok-Adhikari/fullpage/qEOYrPL?nocache=true&amp;view=fullpage"
-      sandbox="allow-downloads allow-forms allow-modals allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-same-origin allow-scripts allow-top-navigation-by-user-activation" allow="accelerometer *; bluetooth *; camera *; clipboard-read *; clipboard-write *; display-capture *; encrypted-media *; geolocation *; gyroscope *; language-detector *; language-model *; microphone *; midi *; rewriter *; serial *; summarizer *; translator *; web-share *; writer *; xr-spatial-tracking *" allowTransparency="true"
-      allowpaymentrequest="true" allowfullscreen="true" class="result-iframe" loading="lazy"></iframe>
+
+  <!-- Header -->
+
+  <header>
+
+    <div class="wrap nav">
+
+      <a class="brand" href="#top">
+
+        <img src="https://i.postimg.cc/brjJSBwq/Logo.png" alt="Sanatan Seva Trust logo" />
+
+        <span>Sanatan Seva Trust</span>
+
+      </a>
+
+      <nav class="navlinks" aria-label="Primary">
+
+        <a href="#about">About</a>
+
+        <a href="#causes">Causes</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#events">Events</a>
+
+        <a href="#donate">Donate</a>
+
+        <a href="#gallery">Gallery</a>
+
+        <a href="#contact">Contact</a>
+
+      </nav>
+
+      <div class="cta">
+
+        <button class="btn ghost" onclick="openModal('joinModal')">Volunteer</button>
+
+        <button class="btn primary" onclick="scrollToId('donate')">Donate</button>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- Hero -->
+
+  <section class="hero" id="top">
+
+    <div class="wrap">
+
+      <div class="grid">
+
+        <div>
+
+          <div class="kicker">Seva • Satya • Sanskar</div>
+
+          <h1>Serving Dharma with Compassion & Courage <span style="color:var(--saffron)">🚩</span></h1>
+
+          <p class="lead">We protect and feed <b>cows</b>, rescue <b>street dogs</b>, support <b>temples</b>, and spread <b>Sanatan values</b>. Join our tribe of volunteers and donors across India and the world.</p>
+
+          <div class="badges">
+
+            <span class="tag">Gau Seva</span>
+
+            <span class="tag">Annadanam</span>
+
+            <span class="tag">Temple Restoration</span>
+
+            <span class="tag">Stray Care</span>
+
+          </div>
+
+          <div class="mt-4">
+
+            <button class="btn primary" onclick="openModal('donateModal')">Quick Donate (UPI) 💝</button>
+
+            <button class="btn" onclick="openModal('prayerModal')">Light a Diya 🪔</button>
+
+          </div>
+
+        </div>
+
+        <div class="card pad center">
+
+          <img src="https://i.postimg.cc/Cx5D8WLv/117c0a3d-0940-45bf-802c-16d37665ddf0.png" alt="Seva in action" style="border-radius:16px"/>
+
+          <p class="mt-2"><b>Founder:</b> <span id="founderName">Adhikari</span> — Born in Kashi • 24 years • Dedicated to Sanatan.</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="flag-wrap"><div class="flag" aria-hidden="true"></div></div>
+
+  </section>
+
+
+
+  <!-- Counters -->
+
+  <section>
+
+    <div class="wrap">
+
+      <div class="meters">
+
+        <div class="meter"><b data-count="25000">0</b><div>Meals served (Annadanam)</div></div>
+
+        <div class="meter"><b data-count="1800">0</b><div>Street dogs fed</div></div>
+
+        <div class="meter"><b data-count="420">0</b><div>Gau Seva cases</div></div>
+
+        <div class="meter"><b data-count="36">0</b><div>Temples supported</div></div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- About -->
+
+  <section id="about">
+
+    <div class="wrap">
+
+      <div class="section-head">
+
+        <h2>About Us</h2>
+
+        <a href="#contact" class="btn ghost">Ask a Question</a>
+
+      </div>
+
+      <div class="grid-2">
+
+        <div class="card pad">
+
+          <p><b>Sanatan Seva Trust</b> is a charitable, dharmic movement rooted in compassion and unity. From feeding abandoned animals to rebuilding village temples, every rupee goes straight into seva. We believe in <i>“धर्मो रक्षति रक्षितः”</i> — by protecting dharma, we are protected by dharma.</p>
+
+          <div class="features mt-3">
+
+            <div class="feature"><b>Transparency</b><div class="mt-1">Open books, real updates</div></div>
+
+            <div class="feature"><b>Grassroots</b><div class="mt-1">Local rescue networks</div></div>
+
+            <div class="feature"><b>Inclusivity</b><div class="mt-1">All faiths welcome</div></div>
+
+            <div class="feature"><b>Accountability</b><div class="mt-1">Impact first</div></div>
+
+          </div>
+
+        </div>
+
+        <div class="card pad">
+
+          <div class="timeline">
+
+            <div class="tick"><b>2023</b> — First annadanam drive in Varanasi</div>
+
+            <div class="tick"><b>2024</b> — Launched stray care in Bengaluru</div>
+
+            <div class="tick"><b>2025</b> — Temple restoration fund initiated</div>
+
+            <div class="tick"><b>Now</b> — Expanding Gaushala partnerships</div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Causes -->
+
+  <section id="causes" style="background:var(--saffron-soft)">
+
+    <div class="wrap">
+
+      <div class="section-head"><h2>Our Causes</h2><span></span></div>
+
+      <div class="grid-3">
+
+        <article class="card pad">
+
+          <img src="https://i.postimg.cc/mhf5s7jX/Join-us-in-honoring-the-sacred-bond-between-humans.jpg" alt="Gau seva" style="border-radius:14px"/>
+
+          <h3 class="mt-2">🐄 Gau Seva</h3>
+
+          <p>Medical care, fodder, rescues, and permanent shelter through partner gaushalas.</p>
+
+          <button class="btn" onclick="openModal('donateModal')">Sponsor Fodder</button>
+
+        </article>
+
+        <article class="card pad">
+
+          <img src="https://i.postimg.cc/kXYyKQKk/One-Man-Who-Changed-Countless-Lives-Of-Stray.jpg" alt="Street dog care" style="border-radius:14px"/>
+
+          <h3 class="mt-2">🐕 Street Dog Care</h3>
+
+          <p>Daily feeding, sterilization support (ABC), vaccinations and adoptions.</p>
+
+          <button class="btn" onclick="openModal('joinModal')">Join Feeder Squad</button>
+
+        </article>
+
+        <article class="card pad">
+
+          <img src="https://i.postimg.cc/V6Fq6nzZ/faf74538-7ccb-4d61-8759-6bfdd3a7caaf.jpg" alt="Temple support" style="border-radius:14px"/>
+
+          <h3 class="mt-2">🏛️ Temple Support</h3>
+
+          <p>Pooja samagri, renovation grants, priest assistance and cultural workshops.</p>
+
+          <button class="btn" onclick="scrollToId('projects')">See Projects</button>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Projects -->
+
+  <section id="projects">
+
+    <div class="wrap">
+
+      <div class="section-head"><h2>Active Projects</h2><a href="#donate" class="btn primary">Fund a Project</a></div>
+
+      <div class="grid-3">
+
+        <article class="card pad">
+
+          <h3>Gaushala Feed Drive — Ramanagara</h3>
+
+          <p class="mt-1">Monthly fodder & mineral mix for 60 cows. Target: ₹1,20,000</p>
+
+          <progress max="100" value="45" style="width:100%"></progress>
+
+          <div class="mt-1"><small>45% funded</small></div>
+
+        </article>
+
+        <article class="card pad">
+
+          <h3>Temple Roof Repair — Chikkamagaluru</h3>
+
+          <p class="mt-1">Weatherproofing & tiles for heritage shrine. Target: ₹2,75,000</p>
+
+          <progress max="100" value="62" style="width:100%"></progress>
+
+          <div class="mt-1"><small>62% funded</small></div>
+
+        </article>
+
+        <article class="card pad">
+
+          <h3>ABC & Vaccination — South Bengaluru</h3>
+
+          <p class="mt-1">20 sterilizations & 100 anti rabies shots. Target: ₹95,000</p>
+
+          <progress max="100" value="30" style="width:100%"></progress>
+
+          <div class="mt-1"><small>30% funded</small></div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Events -->
+
+  <section id="events" style="background:linear-gradient(0deg,#fff, #fff7ec)">
+
+    <div class="wrap">
+
+      <div class="section-head"><h2>Upcoming Seva Events</h2><span></span></div>
+
+      <div class="grid-3">
+
+        <div class="card pad">
+
+          <b>Annadanam @ Temple Street</b>
+
+          <div class="mt-1">Date: 01 Sep 2025 • Bengaluru</div>
+
+          <div>Volunteers needed: 15</div>
+
+          <button class="btn mt-2" onclick="openModal('joinModal')">Volunteer</button>
+
+        </div>
+
+        <div class="card pad">
+
+          <b>Gaushala Cleanup & Feed</b>
+
+          <div class="mt-1">Date: 07 Sep 2025 • Ramanagara</div>
+
+          <div>Volunteers needed: 10</div>
+
+          <button class="btn mt-2" onclick="openModal('joinModal')">Volunteer</button>
+
+        </div>
+
+        <div class="card pad">
+
+          <b>Temple Restoration Visit</b>
+
+          <div class="mt-1">Date: 15 Sep 2025 • Chikkamagaluru</div>
+
+          <div>Volunteers needed: 8</div>
+
+          <button class="btn mt-2" onclick="openModal('joinModal')">Volunteer</button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Donate -->
+
+  <section id="donate">
+
+    <div class="wrap">
+
+      <div class="section-head"><h2>Support Our Seva</h2><button class="btn primary" onclick="openModal('donateModal')">Quick UPI</button></div>
+
+      <div class="donate-grid">
+
+        <div class="card pad">
+
+          <h3>Donate via UPI / QR</h3>
+
+          <p class="mt-1">Scan a QR or tap the UPI link to contribute instantly. Receipts available on request.</p>
+
+          <div class="qr-wall mt-2">
+
+            <div class="qr"><img src="https://i.postimg.cc/FzXwDkWK/IMG-20250821-WA0039.jpg" alt="QR 1"><div class="center mt-1"><small>General Fund</small></div></div>
+
+            <div class="qr"><img src="https://i.postimg.cc/FzXwDkWK/IMG-20250821-WA0039.jpg" alt="QR 2"><div class="center mt-1"><small>Gau Seva</small></div></div>
+
+            <div class="qr"><img src="https://i.postimg.cc/NMDP7CHd/IMG-20250821-WA0038.jpg" alt="QR 3"><div class="center mt-1"><small>Temple Support</small></div></div>
+
+          </div>
+
+          <div class="mt-3">
+
+            <button class="btn" onclick="upiPay(251,'Seva Donation')">Pay ₹251</button>
+
+            <button class="btn" onclick="upiPay(501,'Seva Donation')">Pay ₹501</button>
+
+            <button class="btn" onclick="upiPay(1001,'Seva Donation')">Pay ₹1001</button>
+
+          </div>
+
+        </div>
+
+        <div class="card pad">
+
+          <h3>Bank Transfer</h3>
+
+          <div class="bank mt-2">
+
+            <div><b>Account Name:</b> ASHOK ADHIKARI -UPI- 8448129130@ybl </div>
+
+            <div><b>Account No:</b> <code>0348114155</div>
+
+            <div><b>IFSC:</b> <code>KKBK0000286</code></div>
+
+            <div><b>Bank:</b> <code>KOTAKMAHINDRABANK</code></div>
+
+            <div><b>Branch:</b> <code>MUMBAI</code></div>
+
+          </div>
+
+          <div class="mt-3">
+
+            <label for="utr">Share UTR / Screenshot (WhatsApp)</label>
+
+            <div class="row mt-1">
+
+              <input id="utr" placeholder="Enter UTR (optional)" />
+
+              <button class="btn primary" onclick="shareOnWhatsApp()">Send on WhatsApp</button>
+
+            </div>
+
+            <small>We verify and send confirmation.</small>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Testimonials -->
+
+  <section>
+
+    <div class="wrap">
+
+      <div class="section-head"><h2>Voices of Our Community</h2><span></span></div>
+
+      <div class="grid-3">
+
+        <article class="card pad"><p>“Pure intention. Real seva. Happy to support every month.”</p><small>— Ananya, Mumbai</small></article>
+
+        <article class="card pad"><p>“We adopted a stray pup via the trust — healthy and playful!”</p><small>— Kabir, Bengaluru</small></article>
+
+        <article class="card pad"><p>“Temple roof fixed before monsoon. Grateful to all donors.”</p><small>— Ria, Pune</small></article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Gallery -->
+
+  <section id="gallery" style="background:var(--saffron-soft)">
+
+    <div class="wrap">
+
+      <div class="section-head"><h2>Gallery</h2><button class="btn ghost" onclick="shuffleGallery()">Shuffle</button></div>
+
+      <div class="gallery" id="galleryGrid">
+
+        <img src="https://i.postimg.cc/QtvmHj3Z/3fea5b49d3de66a414520b9f108e36b0.jpg" alt="Seva 1" onclick="light(this.src)"/>
+
+        <img src="https://i.postimg.cc/jS8zDRH3/1452695d8bdc7ae2b042a376ff420a6f.jpg" alt="Seva 2" onclick="light(this.src)"/>
+
+        <img src="https://i.postimg.cc/bwFtz3PK/3db667457a4e41e2cc6d3943303c95c8.jpg" alt="Seva 3" onclick="light(this.src)"/>
+
+        <img src="https://i.postimg.cc/Nfdy4pK5/1174bd459245e870308fccaef388b35f.jpg" alt="Seva 4" onclick="light(this.src)"/>
+
+        <img src="https://i.postimg.cc/x1W1x7nT/cc523fe8c0ee13451623d43f88688b40.jpg" alt="Seva 5" onclick="light(this.src)"/>
+
+        <img src="https://i.postimg.cc/8cK1hXZG/adff61a9c69eca3760995813f25b7d2a.jpg" alt="Seva 6" onclick="light(this.src)"/>
+
+        <img src="https://i.postimg.cc/JzB1kqZw/7dd8cfd213bdc8808342ff1d39e539d5.jpg" alt="Seva 7" onclick="light(this.src)"/>
+
+        <img src="https://i.postimg.cc/nrzxcYpP/eccd829757c4e6d2c30335816849c684.jpg" alt="Seva 8" onclick="light(this.src)"/>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Blog / Articles -->
+
+  <section id="blog">
+
+    <div class="wrap">
+
+      <div class="section-head"><h2>Dharmic Reads</h2><a class="btn ghost" href="#">View All</a></div>
+
+      <div class="grid-3">
+
+        <article class="card pad"><b>The Science of Prasad</b><p class="mt-1">How prasadam nurtures gratitude and community bonding.</p><a href="#" class="btn mt-2">Read</a></article>
+
+        <article class="card pad"><b>Why Gau Seva matters</b><p class="mt-1">Economy, ecology & spirituality — a holistic view.</p><a href="#" class="btn mt-2">Read</a></article>
+
+        <article class="card pad"><b>Temple Architecture 101</b><p class="mt-1">Decoding Vastu and shilpa shastra basics.</p><a href="#" class="btn mt-2">Read</a></article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- FAQ -->
+
+  <section>
+
+    <div class="wrap">
+
+      <div class="section-head"><h2>FAQs</h2><span></span></div>
+
+      <details><summary>Are donations tax exempt?</summary><p class="mt-1">Yes.</p></details>
+
+      <details><summary>How do I get updates?</summary><p class="mt-1">Join our WhatsApp group and Instagram for weekly impact stories.</p></details>
+
+      <details><summary>Can I sponsor a specific case?</summary><p class="mt-1">Yes, message us a case code (e.g., GAU 0420) and we’ll share details.</p></details>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Contact -->
+
+  <section id="contact" style="background:linear-gradient(0deg,#fff7ec,#fff)">
+
+    <div class="wrap">
+
+      <div class="section-head"><h2>Contact / Volunteer</h2><span></span></div>
+
+      <div class="grid-2">
+
+        <div class="card pad">
+
+          <form onsubmit="event.preventDefault(); openModal('thanksModal'); this.reset();">
+
+            <div class="row">
+
+              <div>
+
+                <label>Name</label>
+
+                <input required placeholder="Your full name" />
+
+              </div>
+
+              <div>
+
+                <label>Phone</label>
+
+                <input required placeholder="WhatsApp number" />
+
+              </div>
+
+            </div>
+
+            <div class="mt-2">
+
+              <label>Email</label>
+
+              <input placeholder="you@example.com" type="email" />
+
+            </div>
+
+            <div class="mt-2">
+
+              <label>Message</label>
+
+              <textarea rows="4" placeholder="How would you like to help?"></textarea>
+
+            </div>
+
+            <div class="mt-3">
+
+              <button class="btn primary" type="submit">Send Inquiry</button>
+
+              <button class="btn" type="button" onclick="openModal('joinModal')">Volunteer Form</button>
+
+            </div>
+
+          </form>
+
+        </div>
+
+        <div class="card pad">
+
+          <h3>Store / Darshan Point</h3>
+
+          <p>115 D, Bileekhali Road, Hosur Rd, Bommanahalli, Bengaluru — 560068</p>
+
+          <p>Open: 7 AM – 9 PM 
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Footer -->
+
+  <footer>
+
+    <div class="wrap" style="padding:30px 18px">
+
+      <div class="fcols">
+
+        <div>
+
+          <div class="brand"><img src="https://i.postimg.cc/brjJSBwq/Logo.png" alt="logo"/><span>Sanatan Seva Trust</span></div>
+
+          <p class="mt-2">Service to Dharma, Humanity & Nature. Powered by GitHub Pages.</p>
+
+          <img src="https://i.postimg.cc/FzXwDkWK/IMG-20250821-WA0039.jpg" alt="payments" style="height:26px;margin-top:8px"/>
+
+        </div>
+
+        <div>
+
+          <b>Explore</b>
+
+          <ul class="mt-1">
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#causes">Causes</a></li>
+
+            <li><a href="#projects">Projects</a></li>
+
+            <li><a href="#donate">Donate</a></li>
+
+          </ul>
+
+        </div>
+
+        <div>
+
+          <b>Resources</b>
+
+          <ul class="mt-1">
+
+            <li><a href="#blog">Blog</a></li>
+
+            <li><a href="#events">Events</a></li>
+
+            <li><a href="#gallery">Gallery</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+          </ul>
+
+        </div>
+
+        <div>
+
+          <b>Policies</b>
+
+          <ul class="mt-1">
+
+            <li><a href="#">Privacy</a></li>
+
+            <li><a href="#">Terms</a></li>
+
+            <li><a href="#">Refunds</a></li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+      <div class="fine">© 2023- <span id="yy"></span> Sanatan Seva Trust • All rights reserved.</div>
+
+    </div>
+
+  </footer>
+
+
+
+  <!-- Lightbox -->
+
+  <div id="lightbox" onclick="this.style.display='none'">
+
+    <img class="box" id="lightImg" alt="Preview"/>
 
   </div>
 
-  <div id="pen-ad"></div>
-
-   <textarea id="init-data" style="display:none">{&quot;__browser&quot;:{&quot;country&quot;:&quot;KH&quot;,&quot;device&quot;:&quot;unknown&quot;,&quot;mobile&quot;:true,&quot;name&quot;:&quot;chrome&quot;,&quot;platform&quot;:&quot;android&quot;,&quot;version&quot;:&quot;138&quot;},&quot;__constants&quot;:{},&quot;__CPDATA&quot;:{&quot;domain_iframe&quot;:&quot;https://cdpn.io&quot;,&quot;environment&quot;:&quot;production&quot;,&quot;host&quot;:&quot;codepen.io&quot;,&quot;iframe_allow&quot;:&quot;accelerometer *; bluetooth *; camera *; clipboard-read *; clipboard-write *; display-capture *; encrypted-media *; geolocation *; gyroscope *; language-detector *; language-model *; microphone *; midi *; rewriter *; serial *; summarizer *; translator *; web-share *; writer *; xr-spatial-tracking *&quot;,&quot;iframe_sandbox&quot;:&quot;allow-downloads allow-forms allow-modals allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-same-origin allow-scripts allow-top-navigation-by-user-activation&quot;},&quot;__graphql&quot;:{&quot;data&quot;:{&quot;data&quot;:{&quot;sessionUser&quot;:{&quot;id&quot;:&quot;NjJWyn&quot;,&quot;name&quot;:&quot;Ashok Adhikari&quot;,&quot;title&quot;:&quot;Ashok Adhikari&quot;,&quot;avatar&quot;:&quot;https://assets.codepen.io/t-1/user-default-avatar.jpg?format=auto&amp;version=0&quot;,&quot;currentContext&quot;:{&quot;id&quot;:&quot;NjJWyn&quot;,&quot;title&quot;:&quot;Ashok Adhikari&quot;,&quot;name&quot;:&quot;Ashok Adhikari&quot;,&quot;avatar&quot;:&quot;https://assets.codepen.io/t-1/user-default-avatar.jpg?format=auto&amp;version=0&quot;,&quot;username&quot;:&quot;Ashok-Adhikari&quot;,&quot;__typename&quot;:&quot;User&quot;},&quot;currentTeamId&quot;:null,&quot;username&quot;:&quot;Ashok-Adhikari&quot;,&quot;admin&quot;:false,&quot;anon&quot;:false,&quot;pro&quot;:false,&quot;verified&quot;:true,&quot;featureFlags&quot;:[],&quot;teams&quot;:[],&quot;__typename&quot;:&quot;User&quot;}}},&quot;url&quot;:&quot;https://codepen.io/graphql&quot;,&quot;api&quot;:&quot;cprails&quot;},&quot;__user&quot;:{&quot;anon&quot;:false,&quot;base_url&quot;:&quot;/Ashok-Adhikari/&quot;,&quot;cohorts&quot;:[],&quot;current_team_hashid&quot;:null,&quot;current_team_id&quot;:0,&quot;hashid&quot;:&quot;NjJWyn&quot;,&quot;id&quot;:15238992,&quot;itemType&quot;:&quot;user&quot;,&quot;name&quot;:&quot;Ashok Adhikari&quot;,&quot;paid&quot;:false,&quot;tier&quot;:0,&quot;username&quot;:&quot;Ashok-Adhikari&quot;,&quot;created_at&quot;:&quot;2025-08-21T10:14:46.659Z&quot;,&quot;email_verified&quot;:true,&quot;collections_count&quot;:1,&quot;collections_private_count&quot;:1,&quot;followers_count&quot;:0,&quot;followings_count&quot;:0,&quot;pens_count&quot;:2,&quot;pens_private_count&quot;:0,&quot;projects_count&quot;:0,&quot;projects_private_count&quot;:0},&quot;__firebase&quot;:{&quot;config&quot;:{&quot;apiKey&quot;:&quot;AIzaSyBgLAe7N_MdFpuVofMkcQLGwwhUu5tuxls&quot;,&quot;authDomain&quot;:&quot;codepen-store-production.firebaseapp.com&quot;,&quot;databaseURL&quot;:&quot;https://codepen-store-production.firebaseio.com&quot;,&quot;disabled&quot;:false,&quot;projectId&quot;:&quot;codepen-store-production&quot;},&quot;token&quot;:&quot;eyJhbGciOiJSUzI1NiJ9.eyJhdWQiOiJodHRwczovL2lkZW50aXR5dG9vbGtpdC5nb29nbGVhcGlzLmNvbS9nb29nbGUuaWRlbnRpdHkuaWRlbnRpdHl0b29sa2l0LnYxLklkZW50aXR5VG9vbGtpdCIsImNsYWltcyI6eyJvd25lcklkIjoiTmpKV3luIiwiYWRtaW4iOmZhbHNlfSwiZXhwIjoxNzU1ODA2NzUyLCJpYXQiOjE3NTU4MDMxNTIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLThva3lsQGNvZGVwZW4tc3RvcmUtcHJvZHVjdGlvbi5pYW0uZ3NlcnZpY2VhY2NvdW50LmNvbSIsInN1YiI6ImZpcmViYXNlLWFkbWluc2RrLThva3lsQGNvZGVwZW4tc3RvcmUtcHJvZHVjdGlvbi5pYW0uZ3NlcnZpY2VhY2NvdW50LmNvbSIsInVpZCI6Ik5qSld5biJ9.MXyr4PUbiZfgN7Pfn_4J163AQ5FuzmDDlIKIh1OzdaXQlS4EO6XNcWo8UpfmOkV2neHMsqwnzoNg27_QPMvbsWVyHOoxvdQC_h2KJxOJbe8xFF6mCQYoSt-fEHoFw25YxJPHJepB1cjkdTPDCGPBWpxdW1M23Xu2kYqH3frU48nnq6ASr7Ic-13CYm_NbJ8XAloRUPpTiNXQAD4mbVNfv_3PVIZSz0rfAwIxiFnaHiKoOJkfHl6GhA5l1QkGx-sPpgS9y7zjzTX5lk3wjP8HbSsqoW8x_2Ng8tgFq5YkjO-5zYD_kEU2p_zKSuaViMET_0dOKZSlRrWS55B527fvcg&quot;},&quot;__pay_stripe_public_key&quot;:&quot;pk_live_2GndomDfiklqpSNQn8FrGuwZSMIMzha7DkLJqlYe7IR0ihKAlKdiHg68JJc5eVPt68rzAjzAAVXcUwjySHRCsgjQQ00gtRBUFNH&quot;,&quot;__pay_braintree_env&quot;:&quot;production&quot;,&quot;__item&quot;:&quot;{\&quot;id\&quot;:83745710,\&quot;hashid\&quot;:\&quot;qEOYrPL\&quot;,\&quot;itemType\&quot;:\&quot;pen\&quot;,\&quot;user_id\&quot;:15238992,\&quot;slug_hash\&quot;:\&quot;qEOYrPL\&quot;,\&quot;private\&quot;:false,\&quot;slug_hash_private\&quot;:\&quot;0f9d65d490e4ec566089528fb6f9d32b\&quot;}&quot;,&quot;__profiled&quot;:{&quot;base_url&quot;:&quot;/Ashok-Adhikari&quot;,&quot;hashid&quot;:&quot;NjJWyn&quot;,&quot;id&quot;:15238992,&quot;name&quot;:&quot;Ashok Adhikari&quot;,&quot;type&quot;:&quot;user&quot;,&quot;username&quot;:&quot;Ashok-Adhikari&quot;},&quot;__pageType&quot;:&quot;full&quot;}</textarea>
-
-  <div id="popup-overlay" class="overlay popup-overlay"></div>
-  <div id="modal-overlay" class="overlay modal-overlay"></div>
-
-  <script src="https://cpwebassets.codepen.io/assets/common/everypage-c0439686246cf4a1465a9bf7bcc4b0a7a720b9724e1e14b3aa3bec47880049c4.js"></script>
 
 
-  <script src="https://cpwebassets.codepen.io/assets/packs/js/vendor-fdb9d92a0b47852ce47b.chunk.js"></script>
-<script src="https://cpwebassets.codepen.io/assets/packs/js/3-0e27e749c438569bf1e7.chunk.js"></script>
-<script src="https://cpwebassets.codepen.io/assets/packs/js/everypage-c27ce93748c7f08b849e.js"></script>
-  <script src="https://cpwebassets.codepen.io/assets/editor/full/full_page_renderer-5c5f4d03e4aca2a97df9e03dfc8ed9d048628ec94b84fe63e060b0276d8862f7.js"></script>
+  <!-- Modals -->
+
+  <div id="donateModal" class="hide" role="dialog" aria-modal="true"></div>
+
+  <div id="joinModal" class="hide" role="dialog" aria-modal="true"></div>
+
+  <div id="thanksModal" class="hide" role="dialog" aria-modal="true"></div>
+
+  <div id="prayerModal" class="hide" role="dialog" aria-modal="true"></div>
+
+
+
+  <!-- Back to top -->
+
+  <button id="toTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+
+
+  <script>
+
+    // ------- Simple helpers -------
+
+    const $ = (s) => document.querySelector(s);
+
+    const $$ = (s) => Array.from(document.querySelectorAll(s));
+
+    const scrollToId = id => document.getElementById(id).scrollIntoView({behavior:'smooth'});
+
+
+
+    // Year
+
+    document.getElementById('yy').textContent = new Date().getFullYear();
+
+
+
+    // Back to top visibility
+
+    const toTop = document.getElementById('toTop');
+
+    window.addEventListener('scroll',()=>{ toTop.style.display = window.scrollY>600 ? 'block' : 'none'; });
+
+
+
+    // Floating petals
+
+    function spawnPetal(){
+
+      const p = document.createElement('div');
+
+      p.className = 'petal';
+
+      p.style.left = Math.random()*100 + 'vw';
+
+      p.style.animationDuration = 6 + Math.random()*8 + 's';
+
+      document.body.appendChild(p);
+
+      setTimeout(()=>p.remove(),15000);
+
+    }
+
+    setInterval(spawnPetal, 900);
+
+
+
+    // Counters on view
+
+    const io = new IntersectionObserver((ents)=>{
+
+      ents.forEach(ent=>{
+
+        if(ent.isIntersecting){
+
+          const el = ent.target; const target = +el.getAttribute('data-count'); let n=0; const step = Math.max(1, Math.round(target/140));
+
+          const t = setInterval(()=>{ n+=step; if(n>=target){ n=target; clearInterval(t);} el.textContent=n.toLocaleString('en-IN'); },18);
+
+          io.unobserve(el);
+
+        }
+
+      })
+
+    },{threshold:.4});
+
+    $$('[data-count]').forEach(el=>io.observe(el));
+
+
+
+    // Lightbox
+
+    function light(src){ const lb=$('#lightbox'); $('#lightImg').src=src; lb.style.display='flex'; }
+
+
+
+    function shuffleGallery(){ const g=$('#galleryGrid'); const nodes=[...g.children]; for(let i=nodes.length-1;i>0;i--){const j=Math.floor(Math.random()* (i+1)); g.appendChild(nodes[j]);} }
+
+
+
+    // WhatsApp share
+
+    const BUSINESS = {
+
+      upiName: 'Sanatan Seva Trust',
+
+      upiVPA: 'REPLACE_UPI_ID',      // e.g. SANATAN@okicici
+
+      whatsapp: 'REPLACE_WHATSAPP',  // e.g. 9198XXXXXXXX
+
+      qrImage: 'REPLACE_QR_1_URL'
+
+    };
+
+
+
+    function upiPay(amount, note){
+
+      const p = new URLSearchParams({ pa: BUSINESS.upiVPA, pn: BUSINESS.upiName, am: amount.toFixed(2), tn: note, cu: 'INR' });
+
+      window.location.href = 'upi://pay?' + p.toString();
+
+    }
+
+
+
+    function shareOnWhatsApp(){
+
+      const utr = document.getElementById('utr').value || '-';
+
+      const msg = encodeURIComponent('I have made a donation. UTR: '+utr+' — Please verify.');
+
+      window.open('https://wa.me/'+BUSINESS.whatsapp+'?text='+msg, '_blank');
+
+    }
+
+
+
+    // Accessible modal builder
+
+    function modalTemplate(title, body){
+
+      return `
+
+      <div style="position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;z-index:1400" onclick="closeModal(event)">
+
+        <div role="document" class="card pad" style="max-width:min(92vw,640px)" onclick="event.stopPropagation()">
+
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+
+            <h3 style="margin:0">${title}</h3>
+
+            <button class="btn" onclick="closeAnyModal()">✕</button>
+
+          </div>
+
+          <div class="mt-2">${body}</div>
+
+        </div>
+
+      </div>`;
+
+    }
+
+
+
+    function openModal(id){
+
+      const el = document.getElementById(id);
+
+      if(id==='donateModal'){
+
+        el.innerHTML = modalTemplate('Quick Donation — UPI / QR', `
+
+          <p>Pay securely via UPI. Amount suggestions below or edit in your app.</p>
+
+          <div class="qr-wall mt-2">
+
+            <div class="qr"><img src="REPLACE_QR_1_URL" alt="QR"><div class="center mt-1"><small>General</small></div></div>
+
+            <div class="qr"><img src="REPLACE_QR_2_URL" alt="QR"><div class="center mt-1"><small>Gau Seva</small></div></div>
+
+          </div>
+
+          <div class="mt-3">
+
+            <button class="btn" onclick="upiPay(251,'Seva Donation')">₹251</button>
+
+            <button class="btn" onclick="upiPay(501,'Seva Donation')">₹501</button>
+
+            <button class="btn" onclick="upiPay(1001,'Seva Donation')">₹1001</button>
+
+          </div>
+
+          <small>Note: Replace UPI ID & QR image URLs in code.</small>
+
+        `);
+
+      }
+
+      if(id==='joinModal'){
+
+        el.innerHTML = modalTemplate('Volunteer Registration', `
+
+          <form onsubmit="event.preventDefault(); alert('Thank you! Our team will contact you.'); closeAnyModal();">
+
+            <div class="row">
+
+              <div><label>Full Name</label><input required placeholder="Your name"/></div>
+
+              <div><label>WhatsApp</label><input required placeholder="91XXXXXXXXXX"/></div>
+
+            </div>
+
+            <div class="mt-2"><label>City</label><input placeholder="Your city"/></div>
+
+            <div class="mt-2"><label>Interested in</label>
+
+              <select style="width:100%;padding:12px 14px;border:1px solid #e7d8c8;border-radius:12px">
+
+                <option>Gau Seva</option>
+
+                <option>Street Dog Care</option>
+
+                <option>Temple Support</option>
+
+                <option>Annadanam</option>
+
+              </select>
+
+            </div>
+
+            <div class="mt-2"><label>Message</label><textarea rows="3" placeholder="Tell us about yourself"></textarea></div>
+
+            <div class="mt-3"><button class="btn primary" type="submit">Submit</button></div>
+
+          </form>
+
+        `);
+
+      }
+
+      if(id==='thanksModal'){
+
+        el.innerHTML = modalTemplate('✅ Inquiry Submitted', '<p>We will get back to you shortly. धन्यवाद!</p>');
+
+      }
+
+      if(id==='prayerModal'){
+
+        el.innerHTML = modalTemplate('🪔 Light a Diya (Virtual)', `
+
+          <div class="center">
+
+            <img src="REPLACE_DIYA_GIF_URL" alt="Diya" style="max-height:200px;margin:auto;border-radius:12px;border:2px solid #f3e7db"/>
+
+            <p class="mt-2"><i>Om Sahana Vavatu…</i></p>
+
+          </div>
+
+        `);
+
+      }
+
+      el.classList.remove('hide');
+
+      document.body.style.overflow='hidden';
+
+    }
+
+
+
+    function closeAnyModal(){ $$('#donateModal, #joinModal, #thanksModal, #prayerModal').forEach(m=>m.classList.add('hide')); document.body.style.overflow=''; }
+
+    function closeModal(e){ if(e.target===e.currentTarget) closeAnyModal(); }
+
+
+
+  </script>
+
 </body>
 
 </html>
+
